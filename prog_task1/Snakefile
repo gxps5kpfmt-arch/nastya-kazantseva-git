@@ -1,0 +1,11 @@
+rule all:
+    input:
+        "output/result.txt"
+
+rule generate_result:
+    input:
+        "scripts/task.py"
+    output:
+        "output/result.txt"
+    shell:
+        "python {input} > {output}"
